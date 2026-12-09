@@ -34,6 +34,6 @@
 
 ## （おまけ）本書執筆中に見つけたTeX Live 2026のバグ（他の方により報告済み）
 
-- LuaTeX-ja [https://github.com/luatexja/luatexja/issues/59](verbatim 環境で改ページするとヘッダ内の xkanjiskip が無効になる) **20261122.0修正済**
-- LuaTeX [https://www.mail-archive.com/luatex@tug.org/msg08034.html](Re: [LuaTeX] inconsistent behaviour of \mathit in TeX Live 2026) LuaTeX 1.24.0の `\mathit` バグ（おそらくTeX Live 2027で修正される）
-- lua-unicode-math [https://github.com/zauguin/lua-unicode-math/commit/7ce46bf8522768e973a2f564b2040ae4b9d3e911](Assign mathcodes to remaining characters present in unicode-math-table but missing in MathClass.txt) lua-unicode-mathで `\eth` など一部の文字が出ない
+- LuaTeX-ja [verbatim 環境で改ページするとヘッダ内の xkanjiskip が無効になる](https://github.com/luatexja/luatexja/issues/59) **20261122.0修正済**
+- LuaTeX [Re: [LuaTeX] inconsistent behaviour of \mathit in TeX Live 2026](https://www.mail-archive.com/luatex@tug.org/msg08034.html) LuaTeX 1.24.0の `\mathit` バグ（おそらくTeX Live 2027で修正される）
+- lua-unicode-math [Assign mathcodes to remaining characters present in unicode-math-table but missing in MathClass.txt](https://github.com/zauguin/lua-unicode-math/commit/7ce46bf8522768e973a2f564b2040ae4b9d3e911) lua-unicode-mathで `\eth` など一部の文字が出ない
