@@ -26,7 +26,7 @@
 
 ### amsmath + unicode-math
 
-- [[amsmath] Regression in v2.18e: \genfrac with macro delimiters (e.g., \{, \}, \langle) fails under LuaLaTeX + unicode-math](https://github.com/latex3/unicode-math/issues/680)
+- [[amsmath] Regression in v2.18e: \genfrac with macro delimiters (e.g., \{, \}, \langle) fails under LuaLaTeX + unicode-math](https://github.com/latex3/unicode-math/issues/680) [https://github.com/latex3/unicode-math/pull/681](上流では修正済)だがTeX Liveには降りてきてない
 
 ### fontsetup
 
