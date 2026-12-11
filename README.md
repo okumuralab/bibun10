@@ -7,6 +7,31 @@
 - [技術評論社のページ](https://gihyo.jp/book/2027/978-4-297-16145-3)
 - [Amazonのページ](https://www.amazon.co.jp/dp/4297161451)
 
+## 入力例
+
+第2章の最初の入力例です。手で打ち込んでどうしてもエラーになる場合は、以下をコピペしてやってみてください。
+
+```latex
+\documentclass{jlreq}
+\begin{document}
+
+アインシュタインは $E=mc^2$ と言った。
+
+\end{document}
+```
+
+これでもエラーになるなら、日本語に対応していないpdfLaTeXが使われている可能性があります。次のようにすれば、マジックコメントに対応したシステムならLuaLaTeXが選ばれます。
+
+```latex
+% !TEX program = lualatex
+\documentclass{jlreq}
+\begin{document}
+
+アインシュタインは $E=mc^2$ と言った。
+
+\end{document}
+```
+
 ## Errata
 
 まだありません。
