@@ -47,8 +47,8 @@
 ### 本書執筆中に見つけたTeX Live 2026のバグ（奥村により報告済み）
 
 - luatexja: [\addjfontfeatures{Style=Ruby} が和文フォントに反映されない](https://github.com/luatexja/luatexja/issues/51) **20261004.0修正済**
-- jlreq: [別行見出しの直前で改ページされると、目次のページ番号とリンク先が前のページになる](https://github.com/abenori/jlreq/issues/157)
-- jlreq: [\DocumentMetadata 使用時にクラス読み込みで \__jlreq_complements_setup_amsthm_theoremstyle: が未定義エラーになる（TeX Live 2026 の11月更新以降）](https://github.com/abenori/jlreq/issues/154)
+- jlreq: [別行見出しの直前で改ページされると、目次のページ番号とリンク先が前のページになる](https://github.com/abenori/jlreq/issues/157) **2026-12-22修正済**
+- jlreq: [\DocumentMetadata 使用時にクラス読み込みで \__jlreq_complements_setup_amsthm_theoremstyle: が未定義エラーになる（TeX Live 2026 の11月更新以降）](https://github.com/abenori/jlreq/issues/154) **2026-12-22修正済**
 - amsmath + unicode-math: [[amsmath] Regression in v2.18e: \genfrac with macro delimiters (e.g., \{, \}, \langle) fails under LuaLaTeX + unicode-math](https://github.com/latex3/unicode-math/issues/680) [https://github.com/latex3/unicode-math/pull/681](上流では修正済)だがTeX Liveには降りてきてない
 - fontsetup: `fspfiraot.tex` の5行目と11行目 `BoldItalicFont=FiraSans-BookItalic.otf,%` は `BoldItalicFont=FiraSans-BoldItalic.otf,%` の間違い（2026-09-24メールで報告、2026-10-08返信いただいた）
 
