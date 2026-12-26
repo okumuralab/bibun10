@@ -5,7 +5,9 @@
 （実際には2026年12月28日発売ですが、ややこしいことに奥付には「2027年1月8日第10版第1刷発行」となっていますので、書誌情報としては2027年になるのだろうと思います。）
 
 - [技術評論社のページ](https://gihyo.jp/book/2027/978-4-297-16145-3)
-- [Amazonのページ](https://www.amazon.co.jp/dp/4297161451)
+- [技術評論社PDF版販売ページ](https://gihyo.jp/dp/ebook/2026/978-4-297-16146-0)
+- [Amazonのページ・紙版](https://www.amazon.co.jp/dp/4297161451)
+- [Amazonのページ・Kindle版](https://www.amazon.co.jp/dp/B0HV9YC6LH)
 
 ## 入力例
 
